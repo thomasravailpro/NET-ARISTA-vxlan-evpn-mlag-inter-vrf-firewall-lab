@@ -1,4 +1,4 @@
-# Arista VXLAN EVPN MLAG and Firewall Lab
+# Arista VXLAN EVPN MLAG and Inter-VRF Leaking with Firewall Lab
 
 A VXLAN BGP EVPN fabric with two common enterprise needs, on Arista vEOS-lab in Cisco Modeling Labs (CML):
 
